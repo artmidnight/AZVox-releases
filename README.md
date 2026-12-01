@@ -46,7 +46,7 @@ Your call app needs a way to receive AZVox's cleaned-up voice. AZVox does this w
 4. A VB-Audio window opens: click **Install Driver**, then **OK**.
 5. AZVox renames it so you can find it easily: **AZVox Clean Mic**.
 
-> If AZVox asks you to restart your PC, do it, then open AZVox and click **Rename to AZVox Clean Mic**.
+> **You may need to restart your PC.** After the virtual cable is installed, Windows, VB-Audio or AZVox might ask you to restart. Save your work, restart, then open AZVox again. If you see **Rename to AZVox Clean Mic** in **Calls & cable**, click it to finish. If the cable doesn't show up and nothing asked you to restart, restart anyway.
 
 ### 3. Choose your microphone
 
@@ -148,7 +148,7 @@ The glowing animations play on every PC, even if Windows animations are turned o
 - **Closing the window doesn't turn AZVox off.** It keeps running in the system tray (the small icons next to the clock, bottom right). To quit completely: right-click the AZVox icon → **Quit AZVox**.
 - **Start with Windows** (Settings) starts AZVox automatically when you turn on your PC.
 - **Using speakers instead of a headset?** The other person may hear an echo. See **Calls & cable → Call audio & echo** in the app. With a headset you don't need this.
-- **Help & support** in the app has a full step-by-step guide.
+- The **Help** section in the app has a full step-by-step guide.
 
 ![Help & support](screenshots/help-light.png)
 
@@ -174,15 +174,26 @@ Need help, found a bug, or have an idea? Want a **custom app or automation** for
 
 📧 **devartmidnight@gmail.com**
 
-### Support AZVox
+## Support the developer
 
-AZVox is free. If it helps you, you can support its development:
+AZVox is made by **Art Midnight** and it's free. If it helps your calls, a tip keeps updates coming. Thank you!
 
 ☕ **[Buy me a coffee](https://buymeacoffee.com/artmidnight)**
 
-In the app, **Help & support → Support AZVox** also shows QR codes for **Buy Me a Coffee, GCash, GoTyme Bank (InstaPay), PayPal and Binance (USDT, TRON/TRC20 network)**.
+<table>
+  <tr>
+    <td align="center"><a href="https://buymeacoffee.com/artmidnight"><img src="docs/support/buymeacoffee.png" alt="Buy Me a Coffee QR code" width="170" /></a><br /><b>Buy Me a Coffee</b></td>
+    <td align="center"><img src="docs/support/gcash.png" alt="GCash QR code" width="170" /><br /><b>GCash</b></td>
+    <td align="center"><img src="docs/support/gotyme.png" alt="GoTyme Bank QR code" width="170" /><br /><b>GoTyme Bank</b></td>
+    <td align="center"><img src="docs/support/paypal.png" alt="PayPal QR code" width="170" /><br /><b>PayPal</b></td>
+    <td align="center"><img src="docs/support/usdt.png" alt="USDT TRC20 QR code" width="170" /><br /><b>USDT (TRON, TRC20)</b></td>
+  </tr>
+</table>
 
-![Support AZVox](screenshots/support-card-light.png)
+USDT address (TRON network, TRC20 only): `TLU6HakguhCEtb7dpkzppDinqnMR8NPKFs`
+Send only USDT on the TRON (TRC20) network. Other coins or networks will be lost.
+
+Only use these QR codes from the app or this page.
 
 ---
 
