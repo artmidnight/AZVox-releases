@@ -61,10 +61,10 @@ Still in **Calls & cable** (or on **Home → Devices**):
 
 Go to **Test my mic** in the menu on the left. It records from the microphone you just chose, through AZVox's noise removal.
 
-![Test my mic](screenshots/test-my-mic-light.png)
+![Test my mic](screenshots/test-my-mic-light.gif)
 
 1. **Play the recording on**: choose your headset or speakers (headphones make the difference easiest to hear).
-2. Click **Record 6-second test** and talk normally, with your usual noise around you (fan on, TV on, whatever is normal for you).
+2. Tap the **circle** and talk normally for 6 seconds, with your usual noise around you (fan on, TV on, whatever is normal for you). The circle glows and says **You're speaking** when AZVox hears you.
 3. Click **Original** to hear yourself without AZVox.
 4. Click **With AZVox** to hear the difference.
 
@@ -115,7 +115,7 @@ Pick a **preset**, or drag the **Noise reduction** slider:
 
 **Other voices:**
 - **Reduce background voices** lowers people talking farther away than you.
-- **Your voice only**: click **Learn my voice**, talk for about 10 seconds, then switch it on. AZVox then mutes voices that aren't yours, like a TV, a phone on speaker, or family members.
+- **Your voice only**: turn AZVox on, click **Learn my voice**, read the short story on the screen aloud (about 25 seconds), then switch it on. AZVox then mutes voices that aren't yours, like a TV, a phone on speaker, or family members.
 
 **Tip:** if your voice sounds thin or robotic, or the ends of words get cut, choose a weaker preset or lower the slider a little. **Ctrl+Alt+N** turns noise removal on or off from any app, so you can compare during a call.
 
@@ -133,7 +133,7 @@ Click **Update**. AZVox downloads the new version, installs it and restarts by i
 
 ## Light or dark
 
-AZVox starts in **light mode**. Prefer dark? **Settings → Appearance → Theme**: **Light**, **Dark**, or **System** (follows Windows).
+AZVox starts in **light mode**. Use the **Dark mode / Light mode** button at the top right to switch. To follow Windows, choose **Settings → Appearance → Theme → System**.
 
 ![Dark mode](screenshots/home-dark.png)
 
@@ -150,7 +150,7 @@ The glowing animations play on every PC, even if Windows animations are turned o
 - **Using speakers instead of a headset?** The other person may hear an echo. See **Calls & cable → Call audio & echo** in the app. With a headset you don't need this.
 - The **Help** section in the app has a full step-by-step guide.
 
-![Help & support](screenshots/help-light.png)
+![Help](screenshots/help-light.png)
 
 ---
 
@@ -193,7 +193,9 @@ AZVox is made by **Art Midnight** and it's free. If it helps your calls, a tip k
 USDT address (TRON network, TRC20 only): `TLU6HakguhCEtb7dpkzppDinqnMR8NPKFs`
 Send only USDT on the TRON (TRC20) network. Other coins or networks will be lost.
 
-Only use these QR codes from the app or this page.
+Only use these QR codes from the app or this page. In the app, open **Support** in the menu on the left.
+
+![Support in AZVox](screenshots/support-light.gif)
 
 ---
 
